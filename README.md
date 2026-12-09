@@ -4,18 +4,19 @@ Un launcher Android TV deliberat simplu, în română, cu navigare gândită pen
 
 ## Ce include
 
+- interfață curată, doar cu iconițe și săgeți, fără texte pe ecran;
 - fundal gradient închis, discret;
-- tab **Setări** în dreapta sus;
-- listă orizontală cu aplicațiile favorite instalate;
-- tab **+** pentru a adăuga alte aplicații instalate la favorite;
-- tab final **Toate aplicațiile**, care deschide un panou tip dropdown cu grila completă;
-- iconuri reale încărcate din sistem și lansarea efectivă a aplicațiilor;
-- selector rotunjit care se luminează și pulsoară discret pe aplicația focalizată;
+- iconiță **Setări** în dreapta sus;
+- listă orizontală cu aplicațiile favorite instalate și săgeți de derulare;
+- iconiță **+** pentru a adăuga alte aplicații instalate la favorite;
+- panou centrat **Toate aplicațiile**, cu grilă completă și derulare D-pad;
+- iconuri reale mai mici, încărcate din sistem, și lansare efectivă a aplicațiilor;
+- selector rotunjit care se luminează și pulsoară discret pe iconița focalizată;
 - navigare D-pad: sus/jos, stânga/dreapta, `OK` și `Înapoi`;
-- setări pentru animația selectorului, modul compact, alegerea launcherului implicit și resetarea favoritelor;
+- setări exclusiv vizuale pentru animația selectorului, modul compact, alegerea launcherului implicit și resetarea favoritelor;
 - favoritele și preferințele sunt salvate local, fără cont și fără permisiune de internet.
 
-Aplicația poate fi folosită și ca ecran principal: deschide **Setări → Ecran principal → Alege** și selectează **Lansator TV**.
+Aplicația poate fi folosită și ca ecran principal: deschide iconița cu rotiță din dreapta sus, apoi iconița casă, și selectează **Lansator TV**.
 
 ## Cerințe
 
@@ -59,9 +60,10 @@ app/src/main/java/com/lansatortv/app/
   AppEntry.kt              citirea aplicațiilor instalate
   FavoriteStore.kt         persistire locală a favoritelor și setărilor
   RoundedFocusView.kt      selectorul rotunjit și animația de puls
-  AppTileView.kt           cardurile de pe ecranul principal
-  PickerAppView.kt         cardurile din grila de aplicații
-  SettingRow.kt            rândurile din setări
+  AppTileView.kt           iconițele de pe ecranul principal
+  PickerAppView.kt         iconițele din grila de aplicații
+  SettingIconView.kt       iconițele de setări
+  ArrowButtonView.kt       săgețile de navigare
   GradientBackgroundView.kt fundalul gradient
 ```
 
