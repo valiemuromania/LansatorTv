@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lansator TV</string>
+    <string name="home_overline">ACASĂ</string>
+    <string name="greeting_morning">Bună dimineața.</string>
+    <string name="greeting_afternoon">Bună ziua.</string>
+    <string name="greeting_evening">Bună seara.</string>
+    <string name="choose_favorite">Alege o aplicație favorită și pornește.</string>
+    <string name="settings">Setări</string>
+    <string name="favorites">Favorite</string>
+    <string name="navigation_hint">Navighează cu D-pad · OK pentru a selecta · Înapoi pentru a reveni</string>
+    <string name="add_apps">Adaugă aplicații</string>
+    <string name="all_apps">Toate aplicațiile</string>
+    <string name="add_apps_subtitle">Alege ce vrei să adauți la favorite.</string>
+    <string name="all_apps_subtitle">Toate aplicațiile instalate, într-un singur loc.</string>
+    <string name="no_favorites">Nu ai încă aplicații favorite. Apasă pe + pentru a adăuga.</string>
+    <string name="no_apps">Nu există aplicații disponibile.</string>
+    <string name="no_more_apps">Toate aplicațiile instalate sunt deja în favorite.</string>
+    <string name="added_to_favorites">%1$s a fost adăugat la favorite.</string>
+    <string name="launch_error">Nu pot deschide %1$s.</string>
+    <string name="settings_title">Setări</string>
+    <string name="settings_subtitle">Simplu, exact cum îți place.</string>
+    <string name="glow_title">Animație selector</string>
+    <string name="glow_subtitle">Puls discret în jurul aplicației active</string>
+    <string name="compact_title">Mod compact</string>
+    <string name="compact_subtitle">Mai multe aplicații favorite pe rând</string>
+    <string name="home_title">Ecran principal</string>
+    <string name="home_subtitle">Alege Lansator TV ca launcher implicit</string>
+    <string name="home_action">Alege</string>
+    <string name="reset_title">Resetează favoritele</string>
+    <string name="reset_subtitle">Elimină toate aplicațiile din lista de favorite</string>
+    <string name="reset_action">Resetează</string>
+    <string name="reset_confirm">Confirmă</string>
+    <string name="reset_done">Lista de favorite a fost golită.</string>
+    <string name="reset_empty">Nu ai aplicații favorite de resetat.</string>
+    <string name="about_footer">Lansator TV 1.0 · Datele rămân pe acest televizor</string>
+    <string name="back">Înapoi</string>
+    <string name="choose_home_error">Setările ecranului principal nu sunt disponibile pe acest dispozitiv.</string>
+    <string name="open_app">Deschide %1$s</string>
+    <string name="add_app_to_favorites">Adaugă %1$s la favorite</string>
+    <string name="favorite_badge">Favorită</string>
+    <string name="add_badge">Adaugă</string>
+    <string name="enabled">Activat</string>
+    <string name="disabled">Dezactivat</string>
+    <plurals name="favorite_count">
+        <item quantity="one">%d aplicație favorită</item>
+        <item quantity="few">%d aplicații favorite</item>
+        <item quantity="other">%d de aplicații favorite</item>
+    </plurals>
+</resources>
